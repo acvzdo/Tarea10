@@ -1,0 +1,58 @@
+.caja{
+    width: 100%;
+    height: 100%;
+    border: 1px solid black;
+    color: white;
+    align-content: center;
+    text-align: center;
+}
+.uno{
+    background-color: crimson;
+    grid-area:uno ;
+}
+.dos{
+    background-color: crimson;
+    grid-area:dos ;
+}
+.tres{
+    background-color: burlywood;
+    grid-area: tres;
+}
+.cuatro{
+    background-color: crimson;
+    grid-area:cuatro ;
+}
+.cinco{
+    background-color: cornflowerblue;
+    grid-area: cinco;
+}
+.seis{
+    background-color: cornflowerblue;
+    grid-area:seis;
+}
+.siete{
+    background-color: burlywood;
+    grid-area:siete ;
+}
+.ocho{
+    background-color: burlywood;
+    grid-area: ocho;
+}
+#container{
+    display: grid;
+    grid-template-areas:"uno dos dos tres"
+                        "uno cinco siete cuatro"
+                        "uno ocho seis cuatro"
+                        
+     ;
+     grid-template-columns: 2fr 2fr 2fr 1fr ;
+     gap: 10px;
+     height: 600px;
+     width: 1200px;
+     border: 1px solid rgb(0, 0, 0);
+     padding: 5px;
+     margin-left: 5%;
+}
+h1{
+    margin-left: 5%;
+}
